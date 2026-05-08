@@ -1,0 +1,13 @@
+.chatbot-container {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+}

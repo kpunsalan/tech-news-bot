@@ -1,0 +1,18 @@
+{
+  "name": "tech-news-bot",
+  "version": "1.0.0",
+  "description": "A tech news chatbot that fetches and summarizes top tech news stories",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install-all": "yarn install",
+    "dev": "concurrently \"cd backend && npm start\" \"cd frontend && npm start\"",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
